@@ -1,5 +1,5 @@
 {
-  "name": "mcp-diagnostics",
+  "name": "@iflow-mcp/mcp-diagnostics",
   "version": "1.0.0",
   "description": "MCP Server for reading VS Code diagnostics via Debug Adapter Protocol",
   "main": "dist/index.js",
